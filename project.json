@@ -1,0 +1,23 @@
+{
+  "overview": "An interactive virtual kiosk demo for the Pocket Agronomist Smart Card-Based Precision Farming System. Users insert a virtual smart card, answer diagnostic questions, and receive personalized farming advisory with voice playback and printable output.",
+  "features": [
+    "Two virtual smart cards — Bangladesh and Poland profiles",
+    "Multi-phase session flow: profile confirmation, crop selection, 5 diagnostic questions, AI advisory generation",
+    "Animated kiosk machine with card reader, thermal printer, and component status indicators",
+    "Personalized farming advisory with Web Speech API voice playback",
+    "Thermal receipt-style advisory slip with print/PDF export",
+    "Session log with color-coded event history",
+    "Responsive two-column layout that stacks on mobile"
+  ],
+  "category": "agriculture-demo",
+  "tags": [
+    "farming",
+    "agronomy",
+    "precision-agriculture",
+    "kiosk",
+    "demo",
+    "smart-card",
+    "advisory"
+  ],
+  "last_updated": "2026-04-09T17:05:21.091Z"
+}
